@@ -1,0 +1,20 @@
+# Server .gitignore
+node_modules/
+npm-debug.log*
+logs
+*.log
+
+# Env
+.env
+
+# Build artifacts
+dist/
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
